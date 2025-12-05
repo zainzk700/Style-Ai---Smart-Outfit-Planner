@@ -1,0 +1,7 @@
+{
+  "name": "Style Ai - Smart Outfit Planner",
+  "description": "An intelligent style assistant that analyzes your skin tone and suggests the perfect outfit for weddings, interviews, parties, and casual events based on tailored fashion rules.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
